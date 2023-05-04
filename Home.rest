@@ -66,7 +66,7 @@ Coveralls
 ---------
 
 .. image:: https://coveralls.io/repos/github/martino-vic/loanpy/badge.svg?branch=main
-   :target: https://coveralls.io/github/martino-vic/loanpy?branch=main
+   :target: https://coveralls.io/github/LoanpyDataHub/loanpy
 
 CircleCi
 --------
